@@ -1,0 +1,81 @@
+# CMake
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+CMakeUserPresets.json
+CTestTestfile.cmake
+
+# Build directories
+build/
+Build/
+out/
+dist/
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Qt/QML specific
+*.qmlc
+*.jsc
+*.moc
+ui_*.h
+QML-Learning_autogen/
+*.pro.user
+*.pro.user.*
+.qmake.stash
+
+# Executables
+*.exe
+*.app
+*.out
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Qt Creator specific
+*.user
+*.user.*
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+
+# Debugging
+*.pdb
+*.dSYM/
+*.su
+*.gch
+*.pch
+
+# Dependencies/libraries (if vendored)
+/external/
+/third_party/
+
+# Temporary files
+*.tmp
+*.bak
+*.~
+.#*
+
+# OS-specific
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+$RECYCLE.BIN/
+
+# Python cache (if using Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
